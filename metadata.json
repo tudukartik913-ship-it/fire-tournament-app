@@ -1,0 +1,6 @@
+{
+  "name": "SANJAY ESPORTS",
+  "description": "Free Fire esports tournament arena app with featured championships, solo/duo/squad categories, match tracking, wallet, and player profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

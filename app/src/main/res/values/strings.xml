@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">SANJAY ESPORTS</string>
+    <string name="brand_subtitle">FREE FIRE ARENA</string>
+    <string name="cd_brand_logo">Sanjay Esports Logo</string>
+    <string name="cd_player_avatar">Player Profile Avatar</string>
+    <string name="cd_featured_banner">Featured Free Fire Tournament Banner</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="section_featured">FEATURED CHAMPIONSHIP</string>
+    <string name="section_categories">BATTLE MODES</string>
+    <string name="section_upcoming">UPCOMING TOURNAMENTS</string>
+    <string name="action_view_all">View All</string>
+    <string name="action_join_now">JOIN NOW</string>
+    <string name="action_joined">JOINED</string>
+    <string name="action_details">DETAILS</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_tournament">Tournament</string>
+    <string name="nav_matches">Matches</string>
+    <string name="nav_wallet">Wallet</string>
+    <string name="nav_profile">Profile</string>
+    <string name="admin_portal_title">Admin Portal</string>
+    <string name="admin_portal_subtitle">Authorized tournament &amp; arena controls</string>
+    <string name="support_helpline_title">HELPLINE &amp; SUPPORT</string>
+    <string name="support_whatsapp_number">9732066695</string>
+    <string name="support_whatsapp_e164">919732066695</string>
+    <string name="support_email">sanjaymandi290@gmail.com</string>
+    <string name="official_upi_id">9732066695@ibl</string>
+    <string name="official_upi_name">SANJAY MANDI</string>
+    <string name="cd_phonepe_qr">PhonePe QR Code for SANJAY MANDI</string>
+    <string name="youtube_channel_url">https://www.youtube.com/@HIT444.live9</string>
+    <string name="youtube_handle">\@HIT444.live9</string>
+    <string name="instagram_profile_url">https://www.instagram.com/hit444.live?jplx=YXdtemFmMWU1dGU=</string>
+    <string name="instagram_handle">\@hit444.live</string>
+</resources>
